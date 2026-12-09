@@ -1,0 +1,33 @@
+{
+ "rep": 3,
+ "L": 1,
+ "seeds": {
+  "traj": 2396189424,
+  "lift": 950373870,
+  "init": 2755676859,
+  "subsample": 329224155,
+  "minibatch": 2632084814
+ },
+ "fingerprint": "b3f9b92b62e21850",
+ "P": 641,
+ "n_params": 32440,
+ "n_windows": 236000,
+ "subsample_hash": "ae4e2c4ff5ef7992",
+ "rmsF_true_lag0": 2.189757496747091,
+ "pred_nrmse": 0.11086354038573669,
+ "g0_relfrob": 0.2505477570031407,
+ "g0_pearson": 0.9682142233487163,
+ "g0_spearman": 0.8555273050766019,
+ "rmsF_lag": [
+  1.9752935357981682
+ ],
+ "old_over_current": [],
+ "old_over_true_current": [],
+ "fd": {
+  "linf": 6.152312131968429e-10,
+  "rel": [
+   6.372249414906841e-10
+  ]
+ },
+ "runtime_s": 76.1
+}

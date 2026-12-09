@@ -1,0 +1,19 @@
+{
+ "K": 10,
+ "N_BOOT": 10000,
+ "BOOT_SEED": 12345,
+ "mean": 0.02863613757582552,
+ "sd": 0.006425060976237497,
+ "boot95": [
+  0.024993627790307428,
+  0.032607844846615774
+ ],
+ "t95": [
+  0.024039925835191406,
+  0.03323234931645964
+ ],
+ "n_positive": 10,
+ "submitted_delta": 0.04050454565004308,
+ "verdict": "CI lies above 0: supports faster deletion-cost convergence than sensitivity.",
+ "scope": "conditional on the fixed S2 system and fixed evaluation set"
+}

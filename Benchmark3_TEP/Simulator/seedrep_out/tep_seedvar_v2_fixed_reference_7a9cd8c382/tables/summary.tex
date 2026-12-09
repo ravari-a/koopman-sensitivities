@@ -1,0 +1,12 @@
+% Training-seed variability of the Proposed model conditional on the original fixed TEP dataset (reference cache); EDMDc deterministic, fitted once [tep_simdata_7dd346fa96.pkl, SHA-256 9e5141cad0f9]; SEED-PROV: first training trajectory identical to a manual_prbs regeneration
+% Mean $\pm$ sample SD (ddof=1) over successful seeds; n = successful/requested.
+% RelFrob_Lambda and S-F1_Lambda are referenced to the simulator FD matrix at the probe's operating point.
+% dagger: deterministic on this dataset, fitted once (no seed SD).
+\begin{tabular}{lccccc}
+\toprule
+Method & $n$ & nRMSE $\downarrow$ & nRMSE median & RelFrob$_\Lambda$ $\downarrow$ & S-F1$_\Lambda$ $\uparrow$ \\
+\midrule
+Proposed & 10/10 & $0.303 \pm 0.001$ & $0.303$ & $0.404 \pm 0.007$ & $0.168 \pm 0.004$ \\
+EDMDc (nonlinear dictionary)$^{\dagger}$ & 1/1 & $0.314$ & $0.314$ & $0.861$ & $0.167$ \\
+\bottomrule
+\end{tabular}

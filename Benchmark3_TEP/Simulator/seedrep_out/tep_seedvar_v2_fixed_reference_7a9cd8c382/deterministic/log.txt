@@ -1,0 +1,4 @@
+one-step pairs: train 9200, val 920
+empirical Gamma reference (128, 41, 41)  op-point std=0.1372  learnable output channels: 41/41
+harness ready: 128 eval points (index 0 = equilibrium for Lambda), n_y=41, n_u=11
+edmdc      nRMSE=0.314  RelFrobDev=1.350  Pearson=+0.120  RelFrob_L=0.861  S-F1=0.17  Xi=n/a  Stab=1.000

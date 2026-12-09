@@ -1,0 +1,214 @@
+{
+  "code": "ms-v1",
+  "data": {
+    "version": "ms-data-v1",
+    "entropy": 20270,
+    "streams": {
+      "train": 1,
+      "val": 2
+    },
+    "plant": {
+      "K0_ab": 1287000000000.0,
+      "K0_bc": 1287000000000.0,
+      "K0_ad": 9043000000.0,
+      "E_A_ab": 9758.3,
+      "E_A_bc": 9758.3,
+      "E_A_ad": 8560.0,
+      "H_R_ab": 4.2,
+      "H_R_bc": -11.0,
+      "H_R_ad": -41.85,
+      "Rou": 0.9342,
+      "Cp": 3.01,
+      "Cp_k": 2.0,
+      "A_R": 0.215,
+      "V_R": 10.01,
+      "m_k": 5.0,
+      "T_in": 130.0,
+      "K_w": 4032.0,
+      "C_A0": 5.1,
+      "alpha_p": 1.0,
+      "beta_p": 1.0,
+      "dt": 0.005
+    },
+    "n_train": 64,
+    "n_val": 16,
+    "T_run": 200,
+    "ctrl": [
+      18.0,
+      -4500.0,
+      8.0,
+      2500.0,
+      10
+    ],
+    "accept": {
+      "window": 1,
+      "horizon": 1
+    }
+  },
+  "eval": {
+    "src": "BL-1, MET-1, SF1-DIAG, STAB-ALL",
+    "n_points": 256,
+    "sf1_frac": 0.15
+  },
+  "hp": {
+    "singleton": {
+      "src": "CELL 1 + CELL 10 + CELL 11 (initialization of prop2)",
+      "lift_mode": "lag_typed",
+      "d_block": 128,
+      "r": 64,
+      "sigma": 3.0,
+      "learnable_lift": false,
+      "window": 1,
+      "window_mode": "gaussian",
+      "window_tau": 2.0,
+      "learn_window": false,
+      "horizon": 1,
+      "epochs": 200,
+      "batch_size": 1024,
+      "lr": 0.0005,
+      "eta_min": 1e-05,
+      "alpha": 1.0,
+      "beta": 0.02,
+      "gamma": 0.0,
+      "weight_decay": 1e-05,
+      "grad_clip": 1.0,
+      "use_amp": true,
+      "cap_A0": 0.99,
+      "cap_Ai": 1.0
+    },
+    "prop2": {
+      "src": "BL-9 (PairAugModel) + PROMOTE-2 (schedule)",
+      "pair_list": [
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "d_pair": 128,
+      "sigma": 3.0,
+      "epochs": 250,
+      "lr": 0.0005,
+      "wd": 1e-05,
+      "bs": 4096,
+      "cap_A0": 0.99,
+      "cap_Ai": 1.0
+    },
+    "var": {
+      "src": "BL-2",
+      "ridge": 0.01
+    },
+    "svar": {
+      "src": "BL-2",
+      "l1": 0.05,
+      "iters": 500
+    },
+    "dmdc": {
+      "src": "BL-2",
+      "ridge": 1e-06
+    },
+    "edmdc": {
+      "src": "BL-3",
+      "ridge": 0.0001
+    },
+    "grff": {
+      "src": "BL-4",
+      "Dg": 128,
+      "r": 32,
+      "sigma": 3.0,
+      "epochs": 150,
+      "lr": 0.001,
+      "wd": 1e-05,
+      "bs": 4096,
+      "cap_A0": 0.99,
+      "cap_Ai": 0.3
+    },
+    "kae": {
+      "src": "BL-5",
+      "r": 32,
+      "h": 64,
+      "epochs": 150,
+      "lr": 0.001,
+      "wd": 1e-05,
+      "bs": 4096,
+      "cap_A0": 0.99,
+      "cap_Ai": 0.3
+    },
+    "mlp": {
+      "src": "BL-6",
+      "h": 128,
+      "epochs": 120,
+      "lr": 0.002,
+      "wd": 1e-05,
+      "bs": 4096,
+      "ig_steps": 32
+    },
+    "gvar": {
+      "src": "BL-7",
+      "h": 64,
+      "epochs": 140,
+      "lr": 0.001,
+      "wd": 1e-05,
+      "bs": 4096
+    },
+    "navar": {
+      "src": "BL-7",
+      "h": 48,
+      "epochs": 140,
+      "lr": 0.001,
+      "wd": 1e-05,
+      "bs": 4096
+    },
+    "jrngc": {
+      "src": "BL-7",
+      "h": 128,
+      "epochs": 140,
+      "lr": 0.001,
+      "wd": 1e-05,
+      "bs": 4096
+    }
+  },
+  "streams": {
+    "data_train": 1,
+    "data_val": 2,
+    "eval_points": 3,
+    "prop2_base_feat": 10,
+    "prop2_base_init": 11,
+    "prop2_base_batch": 12,
+    "prop2_feat": 20,
+    "prop2_init": 21,
+    "prop2_batch": 22,
+    "grff_feat": 30,
+    "grff_init": 31,
+    "grff_batch": 32,
+    "kae_init": 41,
+    "kae_batch": 42,
+    "mlp_init": 51,
+    "mlp_batch": 52,
+    "gvar_init": 61,
+    "gvar_batch": 62,
+    "navar_init": 71,
+    "navar_batch": 72,
+    "jrngc_init": 81,
+    "jrngc_batch": 82
+  },
+  "fp_data": "325d97490dad95f9",
+  "fp_eval": "6afd4e1fbdd804c9",
+  "fp_method": {
+    "var": "3309cccd9d9e286a",
+    "svar": "0d88535b970e456c",
+    "dmdc": "a92d955c09bf52b6",
+    "edmdc": "e7706fcec7023434",
+    "grff": "8b59b4e59d07a2aa",
+    "kae": "b9504d02a9e8672b",
+    "mlp": "f29b1b1b5b5bc540",
+    "gvar": "eeeb312ae10dce72",
+    "navar": "2c8dc3cbea2d0513",
+    "jrngc": "e1c0fa5d31fc6954",
+    "prop2": "4d915439d3a729c4",
+    "prop2_base": "6004f0167dd403c3"
+  }
+}

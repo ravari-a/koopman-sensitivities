@@ -1,0 +1,170 @@
+{
+ "config": {
+  "fd_probe_key": "c25084953809",
+  "frozen_src_sha256": {
+   "align_filter": "1c52097b72212c62bf3ca35da11ef06e7977c80ae4cc6ea08fe46fa3d1fcbc07",
+   "bl2_linear": "a162cd94b1eebdad81517e551db72c9d468efb915bc293c61675cea6a0a700ab",
+   "bl3_edmdc": "9b18be08599200d19f446f505cb2a8dcd97356340ad0e6de9189624fa6977e65",
+   "bl4_grff": "8991d9bede8eb6ffcda213781d3d62ae2538d15e5cc894ffc59a66c0b8ab83d8",
+   "bl5_kae": "36931bb76754acc06b1b6f00fa98ab92d3569899f1980eba7b37617372b6da97",
+   "bl6_mlp": "dd98943d37d7074e3eb77d583fbc7ad07297dfbbbe5237f4ba968243c620e0aa",
+   "bl7_neural_granger": "d873b73e1a5f864c8fbec4a0e06c93f0ac8cb3665a324af689bbe60b7134eae0",
+   "bl9_prop_row": "1d3c880ebe0a15a5f0dd7f2f24bcc61343151debef7e64df50eedf1be5ec2afd",
+   "build": "f6ee689198bc9e08dba8f33e05b2a50dcbf8cd7f4d432e2ab248f25c66611d9e",
+   "excitation": "8af60dd69d294539ff7e233a88e66cd9f78041c14720e3ecb96c25bf2b6e51a1",
+   "harness": "a1640ec13ece6bb627728e28b2b69ad8aa034c59a209700840aeaea1af9fd3e4",
+   "identifiability": "e8f4214151ffd9ea2fbcc911b8eede1b2c106a3ed7716959eecfce7397a03e2f",
+   "standardize": "c507061b6e83f63f1f08967f9acc4b2bf7dd650eb280c4aeed5132e3de9874e6",
+   "to_gpu": "7e70e97b7e5ab44be9c1769f08cedb504245a12c11591b10d2e54e56d0a8ed3e",
+   "train": "4593947fa273f349341980d05d4116685f3188385cc9569259cd243fe24072a1",
+   "windows": "c367be2fbfebf296b1301e3a0f04958bd0b47a4c0e7b7232007653f1c38ce17a"
+  },
+  "helper_code_sig": {
+   "BilinearKoopmanRFFControlModel": "87145c1fca032469",
+   "GaussianTimeWindowLift": "1d3cc2d4cc274190",
+   "LagTypedLift": "06acfb8ba3dd944b",
+   "PerVariableCosineRFFLift": "0e8e95a5b4841c06",
+   "_make_prbs_traj": "58720b1ae1b83f3e",
+   "_sim_fd_advance": "b63ee055b905c0fa",
+   "_sim_make": "d6a76c404d20ec7a",
+   "generate_closed_loop_dither_run": "7e92d05cf0bfb3e7",
+   "generate_manual_prbs_run": "bf771801062ddb4b",
+   "koopman_bilinear_windowed_loss": "7682873338dbcddf",
+   "sim_nominal_mv": "052f3931a84de556"
+  },
+  "model_seed_layout": {
+   "batch_base": 20000,
+   "init_base": 10000,
+   "rff_base": 0
+  },
+  "nonsubmitted": [],
+  "numeric_code_sig": {
+   "_seedrep_check_outputs": "ada2cdbe73f80186",
+   "seedrep_align": "a65fe76e3290e710",
+   "seedrep_extreme_report": "fc27a84f5e6b83b5",
+   "seedrep_standardize_f64": "0c02fe4010a87342",
+   "seedrep_truth_for_rep": "d4d2bdc5feb2fc98",
+   "seedrep_validate_normalized": "106954c469488c94",
+   "seedrep_validate_raw": "94c24002dd9da784",
+   "seedrep_validate_scaling": "9f98e33c8f7868be"
+  },
+  "reference_data": {
+   "file": "tep_simdata_7dd346fa96.pkl",
+   "key": {
+    "amp": 0.5,
+    "backend": "python",
+    "clip": true,
+    "dwell": [
+     2,
+     4
+    ],
+    "exc": "closed_dither",
+    "free": 1,
+    "hi": 100.0,
+    "lo": 0.0,
+    "nfrac": 0.05,
+    "ntr": 400,
+    "nva": 40,
+    "rec": 60,
+    "rho": 0.3,
+    "seed0": 1000,
+    "settle": 1.0,
+    "spr": 30,
+    "warm": 4
+   },
+   "n_train_runs": 400,
+   "n_val_runs": 40,
+   "sha256": "9e5141cad0f992d79c46b6fda907c380b145eccc9ca03698bf541ec7eee2e27f",
+   "size_bytes": 2801009
+  },
+  "runner": "seedrep-v2",
+  "settings": {
+   "ALPHA": 1.0,
+   "BATCH_SIZE": 1024,
+   "BETA": 0.3,
+   "DATA_SOURCE": "simulator",
+   "D_BLOCK": 300,
+   "EPOCHS": 150,
+   "FD_HORIZON_STEPS": 1,
+   "FD_SEED": 7,
+   "FD_SIM_INTERVAL": 60,
+   "FD_STEP_ABS_FLOOR": 0.001,
+   "FD_STEP_FRAC": 0.05,
+   "FD_WARMUP_STEPS": 4,
+   "GAMMA": 0.1,
+   "GRAD_CLIP": 1.0,
+   "HORIZON_TRAIN": 1,
+   "LEARNABLE_LIFT": false,
+   "LEARNING_RATE": 0.0005,
+   "LEARN_WINDOW": false,
+   "LIFT_MODE": "lag_typed",
+   "R": 128,
+   "SIGMA": 3.0,
+   "SIM_BACKEND": "python",
+   "SIM_CLIP_MV": true,
+   "SIM_CL_FREE_MULT": 1,
+   "SIM_CL_SETTLE_HOURS": 1.0,
+   "SIM_EXCITE_MODE": "closed_dither",
+   "SIM_MV_HI": 100.0,
+   "SIM_MV_LO": 0.0,
+   "SIM_NOISE_AR_RHO": 0.3,
+   "SIM_NOISE_FRAC": 0.05,
+   "SIM_N_TRAIN_RUNS": 400,
+   "SIM_N_VAL_RUNS": 40,
+   "SIM_PRBS_AMP_FRAC": 0.5,
+   "SIM_PRBS_DWELL": [
+    2,
+    4
+   ],
+   "SIM_RECORD_INTERVAL": 60,
+   "SIM_STEPS_PER_RUN": 30,
+   "SIM_WARMUP_STEPS": 4,
+   "USE_AMP": true,
+   "USE_COMPILE": false,
+   "WEIGHT_DECAY": 1e-05,
+   "WINDOW_L": 6,
+   "WINDOW_MODE": "gaussian",
+   "WINDOW_TAU": 2.0
+  },
+  "standardization": "float64 statistics (seedrep_standardize_f64), float32 model inputs",
+  "study": "fixed_reference",
+  "study_label": "Training-seed variability of the Proposed model conditional on the original fixed TEP dataset (reference cache); EDMDc deterministic, fitted once",
+  "tep_version": "2.5.0+src11ff3c69f9ac",
+  "validation": {
+   "degenerate_sd": 1e-06,
+   "norm_abs": 50.0,
+   "robust_z": 50.0
+  }
+ },
+ "config_hash": "7a9cd8c382",
+ "sessions": [
+  {
+   "cudnn_benchmark": true,
+   "device": "cuda",
+   "gpu": "NVIDIA A100 80GB PCIe",
+   "joblib": "1.4.2",
+   "methods": [
+    "prop",
+    "edmdc"
+   ],
+   "numpy": "1.26.4",
+   "python": "3.11.9",
+   "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "started_at": "2026-10-28T17:11:12",
+   "tep": "2.5.0+src11ff3c69f9ac",
+   "tf32_matmul": true,
+   "torch": "2.2.0+cu121"
+  }
+ ]
+}

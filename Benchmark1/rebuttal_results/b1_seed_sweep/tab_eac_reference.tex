@@ -1,0 +1,20 @@
+\begin{table}[t]
+\centering
+\caption{Trained E/A/C model at the reference budget (800 trajectories, 24000 windows, 800 Adam steps), mean $\pm$ sample SD. 10 repetitions; fixed S2 system and fixed evaluation set; varied trajectories, random features, initialization and training.}
+\label{tab:b1_seed_eac}
+\begin{tabular}{lcc}
+\toprule
+Metric & Mean $\pm$ SD & Submitted \\
+\midrule
+Prediction nRMSE & $0.115 \pm 0.015$ & $0.109$ \\
+$\Gamma^{(1)}$ relFrob & $0.256 \pm 0.004$ & $0.250$ \\
+$\Gamma^{(1)}$ Pearson & $0.968 \pm 0.001$ & $0.969$ \\
+$\Gamma^{(1)}$ Spearman & $0.853 \pm 0.003$ & $0.858$ \\
+$\Lambda^{(1)}$ relFrob & $0.100 \pm 0.017$ & $0.098$ \\
+$\Lambda^{(1)}$ Pearson & $0.998 \pm 0.000$ & $0.998$ \\
+$\Xi$ relFrob & $0.531 \pm 0.007$ & $0.536$ \\
+$\Xi$ Pearson & $0.854 \pm 0.004$ & $0.851$ \\
+Deletion $\widehat V$ relFrob & $0.176 \pm 0.007$ & $0.151$ \\
+\bottomrule
+\end{tabular}
+\end{table}

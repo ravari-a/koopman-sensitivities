@@ -1,0 +1,9 @@
+{
+ "data_digest": "041917c21ff9f273",
+ "eval_digest": "9a0785f2be3a124b",
+ "learnable_channels": 41,
+ "n_eval_points": 128,
+ "n_true_support": 254,
+ "n_val_pairs": 920,
+ "recorded_at": "2026-10-28T17:11:33"
+}

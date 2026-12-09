@@ -1,0 +1,21 @@
+\begin{table}[t]
+\centering
+\caption{Per-seed results of the over-specified-lag experiment. 10 paired seeds; fixed S2 system and evaluation frames; per seed, both lag choices share trajectories, training windows, initialization seed, minibatch order and training budget. $\widehat\Gamma_k=\partial\hat y_{t+1}/\partial y_{t-k}$ at fixed $u_t$ (standardized units); ground truth $\Gamma_0^\star=J_y^\star$ with RMS $\|J_y^\star\|_F=2.190$ and $\Gamma_k^\star=0$ for $k\ge 1$. Magnitudes are RMS over frames of per-frame Frobenius norms; lag blocks are not summed.}
+\label{tab:b1_lag_per_seed}
+\begin{tabular}{ccccccc}
+\toprule
+Rep & Prediction nRMSE ($L=1$) & Prediction nRMSE ($L=2$) & $\widehat\Gamma_0$ relFrob ($L=1$) & $\widehat\Gamma_0$ relFrob ($L=2$) & RMS $\|\widehat\Gamma_1\|_F$ ($L=2$) & RMS ratio $\|\widehat\Gamma_1\|_F / \|\widehat\Gamma_0\|_F$ ($L=2$) \\
+\midrule
+0 & $0.1178$ & $0.1244$ & $0.2612$ & $0.3880$ & $0.3988$ & $0.2439$ \\
+1 & $0.1048$ & $0.1206$ & $0.2654$ & $0.3800$ & $0.4036$ & $0.2420$ \\
+2 & $0.1230$ & $0.1595$ & $0.2558$ & $0.3921$ & $0.4051$ & $0.2472$ \\
+3 & $0.1109$ & $0.1310$ & $0.2505$ & $0.3843$ & $0.4165$ & $0.2496$ \\
+4 & $0.1087$ & $0.1585$ & $0.2608$ & $0.3922$ & $0.3858$ & $0.2363$ \\
+5 & $0.1060$ & $0.1263$ & $0.2499$ & $0.3512$ & $0.3142$ & $0.1823$ \\
+6 & $0.1037$ & $0.1317$ & $0.2529$ & $0.3964$ & $0.3942$ & $0.2415$ \\
+7 & $0.1245$ & $0.1424$ & $0.2565$ & $0.3974$ & $0.3995$ & $0.2454$ \\
+8 & $0.1155$ & $0.1180$ & $0.2566$ & $0.3644$ & $0.3442$ & $0.2033$ \\
+9 & $0.1049$ & $0.1216$ & $0.2647$ & $0.3595$ & $0.3514$ & $0.2046$ \\
+\bottomrule
+\end{tabular}
+\end{table}

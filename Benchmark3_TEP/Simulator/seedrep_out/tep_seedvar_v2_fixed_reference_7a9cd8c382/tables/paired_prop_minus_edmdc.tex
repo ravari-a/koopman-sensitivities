@@ -1,0 +1,13 @@
+% Training-seed variability of the Proposed model conditional on the original fixed TEP dataset (reference cache); EDMDc deterministic, fitted once [tep_simdata_7dd346fa96.pkl, SHA-256 9e5141cad0f9]; SEED-PROV: first training trajectory identical to a manual_prbs regeneration
+% Paired differences Proposed minus EDMDc (nonlinear dictionary) over seeds (reference: single deterministic fit, constant across seeds).
+% Negative favours Proposed for nRMSE and RelFrob_Lambda; positive favours Proposed for S-F1_Lambda.
+% 95% CI: percentile bootstrap over seeds, B=10000. W/T/L = Proposed better / tie / worse.
+\begin{tabular}{lccccc}
+\toprule
+Metric & Mean diff. & SD & 95\% bootstrap CI & $n$ & W/T/L \\
+\midrule
+nRMSE $\downarrow$ & $-0.011$ & $0.001$ & $[-0.012,\ -0.011]$ & 10 & 10/0/0 \\
+RelFrob$_\Lambda$ $\downarrow$ & $-0.457$ & $0.007$ & $[-0.461,\ -0.453]$ & 10 & 10/0/0 \\
+S-F1$_\Lambda$ $\uparrow$ & $0.001$ & $0.004$ & $[-0.001,\ 0.003]$ & 10 & 6/0/4 \\
+\bottomrule
+\end{tabular}

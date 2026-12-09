@@ -1,0 +1,11 @@
+% Paired per-seed differences, Proposed minus EDMDc (nonlinear dictionary), over the n seeds where both completed (seeds 0, 1, 2, 3, 4, 5, 6, 7, 8, 9).
+% CI: 95% percentile bootstrap of the mean difference over seeds (B=10000, seeded). Better/tie/worse counts are for Proposed.
+\begin{tabular}{lcccc}
+\toprule
+Metric & $n$ & Mean diff. $\pm$ SD & 95\% bootstrap CI & Better/tie/worse \\
+\midrule
+nRMSE $\downarrow$ & 10 & $+0.0012 \pm 0.0029$ & $[-0.0003,\ +0.0031]$ & 3/0/7 \\
+RelFrob$_\Lambda$ $\downarrow$ & 10 & $-0.0408 \pm 0.0059$ & $[-0.0442,\ -0.0374]$ & 10/0/0 \\
+S-F1$_\Lambda$ $\uparrow$ & 10 & $+0.0132 \pm 0.0088$ & $[+0.0081,\ +0.0183]$ & 10/0/0 \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,29 @@
+{
+ "checked_at": "2026-10-28T17:05:40",
+ "first_train_trajectory_matches": [
+  "manual_prbs"
+ ],
+ "loky_worker_sees": "<absent, so _gen_one_run would use 'manual_prbs'>",
+ "main_process_sees": "closed_dither",
+ "modes": {
+  "closed_dither": {
+   "identical": false,
+   "max_abs_dY": 5757.3046875,
+   "shape": [
+    30,
+    41
+   ]
+  },
+  "manual_prbs": {
+   "identical": true,
+   "max_abs_dY": 0.0,
+   "shape": [
+    30,
+    41
+   ]
+  }
+ },
+ "reference_file": "tep_simdata_7dd346fa96.pkl",
+ "reference_sha256": "9e5141cad0f992d79c46b6fda907c380b145eccc9ca03698bf541ec7eee2e27f",
+ "seed": 1000
+}

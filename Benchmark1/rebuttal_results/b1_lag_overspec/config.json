@@ -1,0 +1,65 @@
+{
+ "fingerprint": "b3f9b92b62e21850",
+ "FINGERPRINT": {
+  "CFG": {
+   "n_y": 10,
+   "n_u": 3,
+   "T": 300,
+   "T_burn": 50,
+   "sigma_u": 0.5,
+   "sigma_e": 0.03,
+   "L": 1,
+   "D_BLOCK": 64,
+   "D_Z": 40,
+   "H_TRAIN": 4,
+   "lift_sigma": 1.0,
+   "w_lin": 0.3,
+   "w_rec": 0.1,
+   "cap_A0": 0.99,
+   "cap_Ai": 0.3
+  },
+  "N_POOL": 800,
+  "EAC_REF": {
+   "steps": 800,
+   "bs": 1280,
+   "lr": 0.003,
+   "n_keep": 24000
+  },
+  "LAG_GRID": [
+   1,
+   2
+  ],
+  "T_START": 1,
+  "N_EVAL": 1200,
+  "N_FD": 64,
+  "FD_EPS": 1e-06,
+  "SEED_BASE": 20261027,
+  "SEED_ROLES": {
+   "traj": 0,
+   "lift": 1,
+   "init": 2,
+   "subsample": 3,
+   "minibatch": 4
+  },
+  "RNG_DATA": 7,
+  "RNG_EVAL": 0,
+  "system": "c85a5cff9756fecf",
+  "standardization": "3bbe4db2b327a05a",
+  "lag_eval": "62bfa6a67292f737",
+  "lift_rule": "lag 0 = PerVarRFF(seed); lag k>=1 = default_rng([seed, k])"
+ },
+ "LAG": {
+  "LAG_GRID": [
+   1,
+   2
+  ],
+  "N_SEEDS": 10,
+  "N_EVAL": 1200,
+  "N_FD": 64,
+  "FD_EPS": 1e-06,
+  "VAL_STEPS": 50,
+  "N_JOBS": 1,
+  "OUT_DIR": "rebuttal_results/b1_lag_overspec",
+  "T_START": 1
+ }
+}

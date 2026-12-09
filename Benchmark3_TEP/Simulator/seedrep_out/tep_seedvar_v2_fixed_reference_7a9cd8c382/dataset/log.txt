@@ -1,0 +1,15 @@
+  train: kept 400/400 runs (len<7 dropped as diverged/short)
+  val: kept 40/40 runs (len<7 dropped as diverged/short)
+held-out R2(dy | y_t)      = +0.067
+held-out R2(dy | y_t, u_t) = +0.078
+  incremental from u (learnable Lambda) = +0.012
+  (clearly > 0 => proceed to train; ~0 => revisit excitation before trusting Lambda)
+train:  Y_ctx (9200, 6, 41)   Y_tgt (9200, 1, 41)   U_tgt (9200, 1, 11)
+val:    Y_ctx (920, 6, 41)   Y_tgt (920, 1, 41)   U_tgt (920, 1, 11)
+conditional-excitation min-eig = 8.830e-01   cond = 1.2
+  -> if min-eig << 1e-2, Lambda is unidentifiable; fix the dither, do not report S-F1_Lambda
+moved 12.1 MB onto GPU
+Persistence baseline (y_t+h = y_t, all h): 1.0356e-01
+Constant-mean baseline:                    1.2384e+00
+Must beat 1.0356e-01 to be useful.
+  dataset ready: 400 train / 40 val runs; flags: ['extreme_raw_data']

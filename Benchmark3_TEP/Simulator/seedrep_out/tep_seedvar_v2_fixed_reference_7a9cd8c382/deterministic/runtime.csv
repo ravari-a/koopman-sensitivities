@@ -1,0 +1,4 @@
+unit,method,stage,seconds,ok,device,finished_at
+deterministic,-,harness,0.235,True,cuda,2026-10-28T17:11:33
+deterministic,edmdc,fit+evaluate,225.401,True,cuda,2026-10-28T17:15:18
+deterministic,-,unit_total,225.838,True,cuda,2026-10-28T17:15:18

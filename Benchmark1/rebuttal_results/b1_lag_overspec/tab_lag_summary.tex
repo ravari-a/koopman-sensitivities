@@ -1,0 +1,20 @@
+\begin{table}[t]
+\centering
+\caption{Over-specified lag (mean $\pm$ sample SD). 10 paired seeds; fixed S2 system and evaluation frames; per seed, both lag choices share trajectories, training windows, initialization seed, minibatch order and training budget. $\widehat\Gamma_k=\partial\hat y_{t+1}/\partial y_{t-k}$ at fixed $u_t$ (standardized units); ground truth $\Gamma_0^\star=J_y^\star$ with RMS $\|J_y^\star\|_F=2.190$ and $\Gamma_k^\star=0$ for $k\ge 1$. Magnitudes are RMS over frames of per-frame Frobenius norms; lag blocks are not summed.}
+\label{tab:b1_lag_summary}
+\begin{tabular}{lcc}
+\toprule
+Quantity & $L=1$ & $L=2$ \\
+\midrule
+Total features $P$ & 641 & 1281 \\
+Prediction nRMSE & $0.1120 \pm 0.0077$ & $0.1334 \pm 0.0152$ \\
+$\widehat\Gamma_0$ relFrob & $0.2574 \pm 0.0055$ & $0.3805 \pm 0.0165$ \\
+$\widehat\Gamma_0$ Pearson & $0.9669 \pm 0.0013$ & $0.9401 \pm 0.0045$ \\
+$\widehat\Gamma_0$ Spearman & $0.8516 \pm 0.0029$ & $0.8163 \pm 0.0053$ \\
+RMS $\|\widehat\Gamma_0\|_F$ & $1.9613 \pm 0.0086$ & $1.6637 \pm 0.0368$ \\
+RMS $\|\widehat\Gamma_1\|_F$ & n/a & $0.3813 \pm 0.0332$ \\
+RMS ratio $\|\widehat\Gamma_1\|_F / \|\widehat\Gamma_0\|_F$ & n/a & $0.2296 \pm 0.0237$ \\
+RMS ratio $\|\widehat\Gamma_1\|_F / \|J_y^\star\|_F$ & n/a & $0.1741 \pm 0.0151$ \\
+\bottomrule
+\end{tabular}
+\end{table}

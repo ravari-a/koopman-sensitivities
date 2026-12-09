@@ -1,0 +1,5 @@
+unit,method,stage,seconds,ok,device,finished_at
+seed01,prop,train,67.307,True,cuda,2026-10-28T17:17:34
+seed01,-,harness,0.246,True,cuda,2026-10-28T17:17:35
+seed01,prop,evaluate,0.374,True,cuda,2026-10-28T17:17:35
+seed01,-,unit_total,68.033,True,cuda,2026-10-28T17:17:35

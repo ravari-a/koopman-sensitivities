@@ -1,0 +1,6 @@
+unit,method,stage,seconds,ok,device,finished_at
+tep_reference_reproduction_613befc4f0,prop,original pipeline,1739.544,False,cpu,2026-10-28T17:03:01
+tep_reference_reproduction_613befc4f0,-,unit_total,1739.566,True,cpu,2026-10-28T17:03:01
+tep_reference_reproduction_613befc4f0,prop,original pipeline,69.918,True,cuda,2026-10-28T17:07:03
+tep_reference_reproduction_613befc4f0,-,original evaluation,223.837,True,cuda,2026-10-28T17:11:11
+tep_reference_reproduction_613befc4f0,-,unit_total,318.39,True,cuda,2026-10-28T17:11:12

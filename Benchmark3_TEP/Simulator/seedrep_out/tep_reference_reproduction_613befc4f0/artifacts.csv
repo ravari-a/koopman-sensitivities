@@ -1,0 +1,12 @@
+artifact,item,max_abs_diff
+koopman_tep.pt,stats.mu_y,0.0
+koopman_tep.pt,stats.sd_y,0.0
+koopman_tep.pt,stats.mu_u,0.0
+koopman_tep.pt,stats.sd_u,0.0
+koopman_tep.pt,history.val.pred,0.0
+koopman_tep.pt,"model_state (5 tensors, 0 shape mismatches)",0.0
+koopman_tep_lambda_fd.npz,J_phys,0.0
+koopman_tep_lambda_fd.npz,x_eq,0.0
+koopman_tep_lambda_fd.npz,mv_nom,0.0
+koopman_tep_lambda_fd.npz,J_z,0.0
+koopman_tep_lambda_fd.npz,Lam_model_z,0.0

@@ -1,0 +1,63 @@
+{
+ "fingerprint": "c9e4d9f2aab7594d",
+ "FINGERPRINT": {
+  "CFG": {
+   "n_y": 10,
+   "n_u": 3,
+   "T": 300,
+   "T_burn": 50,
+   "sigma_u": 0.5,
+   "sigma_e": 0.03,
+   "L": 1,
+   "D_BLOCK": 64,
+   "D_Z": 40,
+   "H_TRAIN": 4,
+   "lift_sigma": 1.0,
+   "w_lin": 0.3,
+   "w_rec": 0.1,
+   "cap_A0": 0.99,
+   "cap_Ai": 0.3
+  },
+  "N_GRID": [
+   25,
+   50,
+   100,
+   200,
+   400,
+   800
+  ],
+  "N_POOL": 800,
+  "RIDGE": {
+   "r": 0.75,
+   "gamma": 0.25,
+   "lam0": 0.3
+  },
+  "EAC_REF": {
+   "steps": 800,
+   "bs": 1280,
+   "lr": 0.003,
+   "n_keep": 24000
+  },
+  "SEED_BASE": 20261027,
+  "SEED_ROLES": {
+   "traj": 0,
+   "lift": 1,
+   "init": 2,
+   "subsample": 3,
+   "minibatch": 4
+  },
+  "RNG_DATA": 7,
+  "system": "c85a5cff9756fecf",
+  "eval_set": "b78a4e2b85850701",
+  "standardization": "3bbe4db2b327a05a"
+ },
+ "SWEEP": {
+  "N_SEEDS": 10,
+  "SEED_BASE": 20261027,
+  "N_JOBS": 1,
+  "N_BOOT": 10000,
+  "BOOT_SEED": 12345,
+  "OUT_DIR": "rebuttal_results/b1_seed_sweep",
+  "RUN_REPRO_CHECK": true
+ }
+}

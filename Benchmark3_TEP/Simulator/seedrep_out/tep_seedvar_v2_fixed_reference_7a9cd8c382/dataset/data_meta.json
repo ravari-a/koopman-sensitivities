@@ -1,0 +1,298 @@
+{
+ "cond_excitation_min_eig": 0.8829548469383635,
+ "data_digest": "041917c21ff9f273",
+ "data_source": "reference_cache",
+ "extreme_raw": {
+  "u_train": {
+   "max_abs": 100.0,
+   "n_flagged_runs": 0,
+   "n_runs": 400,
+   "top": []
+  },
+  "u_val": {
+   "max_abs": 100.0,
+   "n_flagged_runs": 0,
+   "n_runs": 40,
+   "top": []
+  },
+  "u_zero_mad_channels": [],
+  "y_train": {
+   "max_abs": 7652.94140625,
+   "n_flagged_runs": 152,
+   "n_runs": 400,
+   "top": [
+    {
+     "channel": 37,
+     "robust_z": 498.1877939107292,
+     "run": 157,
+     "t": 26,
+     "value": 2.792691707611084
+    },
+    {
+     "channel": 37,
+     "robust_z": 495.71579407785583,
+     "run": 26,
+     "t": 26,
+     "value": 2.7829811573028564
+    },
+    {
+     "channel": 37,
+     "robust_z": 349.6445719565594,
+     "run": 5,
+     "t": 26,
+     "value": 2.209181785583496
+    },
+    {
+     "channel": 37,
+     "robust_z": 281.0629184135419,
+     "run": 391,
+     "t": 26,
+     "value": 1.939778208732605
+    },
+    {
+     "channel": 37,
+     "robust_z": 270.7561011673746,
+     "run": 136,
+     "t": 26,
+     "value": 1.8992908000946045
+    },
+    {
+     "channel": 37,
+     "robust_z": 253.4626934141552,
+     "run": 99,
+     "t": 26,
+     "value": 1.831358551979065
+    },
+    {
+     "channel": 37,
+     "robust_z": 233.88938186457312,
+     "run": 205,
+     "t": 26,
+     "value": 1.7544703483581543
+    },
+    {
+     "channel": 37,
+     "robust_z": 231.79702206594123,
+     "run": 138,
+     "t": 26,
+     "value": 1.746251106262207
+    },
+    {
+     "channel": 37,
+     "robust_z": 229.86234489064418,
+     "run": 74,
+     "t": 26,
+     "value": 1.7386512756347656
+    },
+    {
+     "channel": 37,
+     "robust_z": 228.16631593511337,
+     "run": 222,
+     "t": 26,
+     "value": 1.7319889068603516
+    }
+   ]
+  },
+  "y_val": {
+   "max_abs": 7275.77001953125,
+   "n_flagged_runs": 14,
+   "n_runs": 40,
+   "top": [
+    {
+     "channel": 37,
+     "robust_z": 276.6057137749149,
+     "run": 28,
+     "t": 26,
+     "value": 1.922269344329834
+    },
+    {
+     "channel": 37,
+     "robust_z": 155.00100211616393,
+     "run": 24,
+     "t": 26,
+     "value": 1.4445797204971313
+    },
+    {
+     "channel": 37,
+     "robust_z": 145.5585866873696,
+     "run": 1,
+     "t": 26,
+     "value": 1.4074878692626953
+    },
+    {
+     "channel": 37,
+     "robust_z": 118.79138478469991,
+     "run": 34,
+     "t": 26,
+     "value": 1.3023405075073242
+    },
+    {
+     "channel": 37,
+     "robust_z": 115.7790276017302,
+     "run": 8,
+     "t": 26,
+     "value": 1.2905073165893555
+    },
+    {
+     "channel": 37,
+     "robust_z": 112.87956098050138,
+     "run": 15,
+     "t": 26,
+     "value": 1.2791175842285156
+    },
+    {
+     "channel": 37,
+     "robust_z": 105.27061573146487,
+     "run": 37,
+     "t": 26,
+     "value": 1.2492280006408691
+    },
+    {
+     "channel": 37,
+     "robust_z": 90.49475854584284,
+     "run": 29,
+     "t": 26,
+     "value": 0.4802192449569702
+    },
+    {
+     "channel": 37,
+     "robust_z": 86.7981085465572,
+     "run": 16,
+     "t": 26,
+     "value": 1.1766639947891235
+    },
+    {
+     "channel": 37,
+     "robust_z": 69.62356969934294,
+     "run": 5,
+     "t": 26,
+     "value": 1.1091986894607544
+    }
+   ]
+  },
+  "y_zero_mad_channels": []
+ },
+ "fd_probe": "c25084953809",
+ "flags": [
+  "extreme_raw_data"
+ ],
+ "mean_mse_val": 1.238438367843628,
+ "n_train_kept": 400,
+ "n_val_kept": 40,
+ "normalized": {
+  "U_tr_list_max_abs": 1.4534275531768799,
+  "U_va_list_max_abs": 1.4222760200500488,
+  "Y_tr_list_max_abs": 19.05807876586914,
+  "Y_va_list_max_abs": 11.663595199584961,
+  "extreme": [],
+  "u_train_max_mean_err": 7.656113854770003e-10,
+  "u_train_max_std_err": 6.267601992959726e-10,
+  "y_train_max_mean_err": 8.326023817062377e-09,
+  "y_train_max_std_err": 1.5689270660423915e-08
+ },
+ "persistence_mse_val": 0.10356059670448303,
+ "prepared_at": "2026-10-28T17:11:32",
+ "provenance": {
+  "checked_at": "2026-10-28T17:05:40",
+  "first_train_trajectory_matches": [
+   "manual_prbs"
+  ],
+  "loky_worker_sees": "<absent, so _gen_one_run would use 'manual_prbs'>",
+  "main_process_sees": "closed_dither",
+  "modes": {
+   "closed_dither": {
+    "identical": false,
+    "max_abs_dY": 5757.3046875,
+    "shape": [
+     30,
+     41
+    ]
+   },
+   "manual_prbs": {
+    "identical": true,
+    "max_abs_dY": 0.0,
+    "shape": [
+     30,
+     41
+    ]
+   }
+  },
+  "reference_file": "tep_simdata_7dd346fa96.pkl",
+  "reference_sha256": "9e5141cad0f992d79c46b6fda907c380b145eccc9ca03698bf541ec7eee2e27f",
+  "seed": 1000
+ },
+ "r2_dy_given_y": 0.06664105730988712,
+ "r2_dy_given_yu": 0.07822897287013031,
+ "raw": {
+  "train": {
+   "dtypes": [
+    "float32/float32"
+   ],
+   "max_len": 30,
+   "min_len": 30,
+   "n_empty": 0,
+   "n_full_length": 400,
+   "n_runs": 400
+  },
+  "val": {
+   "dtypes": [
+    "float32/float32"
+   ],
+   "max_len": 30,
+   "min_len": 30,
+   "n_empty": 0,
+   "n_full_length": 40,
+   "n_runs": 40
+  }
+ },
+ "reference": {
+  "file": "tep_simdata_7dd346fa96.pkl",
+  "key": {
+   "amp": 0.5,
+   "backend": "python",
+   "clip": true,
+   "dwell": [
+    2,
+    4
+   ],
+   "exc": "closed_dither",
+   "free": 1,
+   "hi": 100.0,
+   "lo": 0.0,
+   "nfrac": 0.05,
+   "ntr": 400,
+   "nva": 40,
+   "rec": 60,
+   "rho": 0.3,
+   "seed0": 1000,
+   "settle": 1.0,
+   "spr": 30,
+   "warm": 4
+  },
+  "key_exc_as_recorded": "closed_dither",
+  "n_train_runs": 400,
+  "n_val_runs": 40,
+  "sha256": "9e5141cad0f992d79c46b6fda907c380b145eccc9ca03698bf541ec7eee2e27f",
+  "size_bytes": 2801009
+ },
+ "scaling": {
+  "flagged": false,
+  "u_cell7_stats": {
+   "dtype": "float32",
+   "finite": true,
+   "max_abs_diff_mu": 9.27867560562845e-05,
+   "max_rel_diff_sd": 1.7805163221732191e-06
+  },
+  "u_degenerate_channels": [],
+  "y_cell7_stats": {
+   "dtype": "float32",
+   "finite": true,
+   "max_abs_diff_mu": 0.007508629108087916,
+   "max_rel_diff_sd": 2.079848592251688e-05
+  },
+  "y_degenerate_channels": []
+ },
+ "standardization": "float64 statistics, float32 model inputs (seedrep_standardize_f64)",
+ "study": "fixed_reference",
+ "study_label": "Training-seed variability of the Proposed model conditional on the original fixed TEP dataset (reference cache); EDMDc deterministic, fitted once"
+}

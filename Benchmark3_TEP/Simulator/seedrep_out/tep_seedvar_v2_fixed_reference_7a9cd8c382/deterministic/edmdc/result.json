@@ -1,0 +1,32 @@
+{
+ "data_digest": "041917c21ff9f273",
+ "device": "cuda",
+ "eval_digest": "9a0785f2be3a124b",
+ "fingerprint": "86477cbd1a2fa167",
+ "finished_at": "2026-10-28T17:15:18",
+ "flags": [
+  "extreme_raw_data"
+ ],
+ "kind": "deterministic",
+ "learnable_channels": 41,
+ "method": "edmdc",
+ "metrics": {
+  "lam_relfrob": 0.8605935871145052,
+  "nrmse": 0.31421107116582814,
+  "sf1": 0.16666666666666666
+ },
+ "n_eval_points": 128,
+ "n_true_support": 254,
+ "n_val_pairs": 920,
+ "runtime_s": 225.402,
+ "secondary": {
+  "gamma_pearsondev_vs_empirical_ref": 0.12037444167049749,
+  "gamma_relfrobdev_vs_empirical_ref": 1.3500027856038854,
+  "stability": 1.0,
+  "xi_ratio_descriptive": null
+ },
+ "seeds": null,
+ "status": "ok",
+ "study": "fixed_reference",
+ "unit": "deterministic"
+}

@@ -1,0 +1,53 @@
+{
+ "data_digest": "041917c21ff9f273",
+ "device": "cuda",
+ "eval_digest": "9a0785f2be3a124b",
+ "fingerprint": "849cd363e935bf29",
+ "finished_at": "2026-10-28T17:23:17",
+ "fitted_model_consistency": {
+  "gamma_cf_vs_model_fd_relfrob": 0.00021610352284583882,
+  "xi_xmv10_cf_vs_model_fd_relfrob": 0.0004834036997713411
+ },
+ "flags": [
+  "extreme_raw_data"
+ ],
+ "kind": "per_seed",
+ "learnable_channels": 41,
+ "method": "prop",
+ "metrics": {
+  "lam_relfrob": 0.4040869787567894,
+  "nrmse": 0.30266502499580383,
+  "sf1": 0.16317991631799164
+ },
+ "n_eval_points": 128,
+ "n_true_support": 254,
+ "n_val_pairs": 920,
+ "runtime_s": 68.026,
+ "secondary": {
+  "gamma_pearsondev_vs_empirical_ref": 0.021567116683623145,
+  "gamma_relfrobdev_vs_empirical_ref": 1.0147679281103448,
+  "stability": 1.0,
+  "xi_ratio_descriptive": 1.049150159772449
+ },
+ "seeds": {
+  "batch_seed": 20006,
+  "init_seed": 10006,
+  "rff_seed": 6,
+  "seed_index": 6
+ },
+ "status": "ok",
+ "study": "fixed_reference",
+ "train_info": {
+  "best_epoch": 150,
+  "best_val_pred_mse": 0.1240868866443634,
+  "epochs_run": 150,
+  "mean_mse_val": 1.238438367843628,
+  "n_nonfinite_epochs": 0,
+  "persistence_mse_val": 0.10356059670448303,
+  "reloaded_from_checkpoint": false,
+  "train_flags": [],
+  "train_seconds": 67.09,
+  "vs_persistence_pct": -19.8205597428658
+ },
+ "unit": "seed06"
+}

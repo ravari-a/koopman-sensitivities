@@ -1,0 +1,43 @@
+quantity,source_cell,saved,reproduced,match_at_printed_precision,abs_diff
+train_runs_kept,data cell,400,400,True,0.0
+val_runs_kept,data cell,40,40,True,0.0
+r2_dy_given_y,CHECK,+0.067,+0.067,True,0.00035877525476119
+r2_dy_given_yu,CHECK,+0.078,+0.078,True,0.00022918525292210667
+r2_incremental_u,CHECK,+0.012,+0.012,True,0.0004120394923167077
+train_window_shape,CELL 8,"(9200, 6, 41)","(9200, 6, 41)",True,
+val_window_shape,CELL 8,"(920, 6, 41)","(920, 6, 41)",True,
+cond_excitation_min_eig,EXC-1,8.830e-01,8.830e-01,True,4.5045669349597084e-05
+cond_excitation_cond,EXC-1,1.2,1.2,True,0.03916716933365638
+persistence_mse_val,CELL 9,1.0356e-01,1.0356e-01,True,1.7947196960521605e-07
+mean_mse_val,CELL 9,1.2385e+00,1.2385e+00,True,1.418685913079365e-05
+best_val_pred_mse,CELL 11,0.1237,0.1237,True,2.4318349361424074e-05
+best_epoch,CELL 11,146,146,True,0.0
+one_step_pairs_train,TEP-BL-1,9200,9200,True,0.0
+one_step_pairs_val,TEP-BL-1,920,920,True,0.0
+gamma_ref_op_point_std,TEP-BL-1,0.1372,0.1372,True,5.736899819780428e-06
+learnable_channels,TEP-BL-1,41,41,True,0.0
+lambda_fast_cos,CELL 34,+0.958,+0.958,True,0.00026037816088553267
+lambda_fast_relfrob,CELL 34,0.286,0.286,True,0.0003591276940007604
+lambda_fast_sign_agree,CELL 34,0.88,0.88,True,0.0050000000000000044
+lambda_full_cos,CELL 34,+0.974,+0.974,True,0.0003202947546827595
+lambda_full_relfrob,CELL 34,0.418,0.418,True,0.00011116611640749063
+lambda_full_sign_agree,CELL 34,0.32,0.32,True,0.003725055432372504
+headline_model_lambda_z,CELL 34,-9.6551e-02,-9.6551e-02,True,1.479396820047718e-07
+headline_fd_z,CELL 34,-2.2384e-02,-2.2384e-02,True,3.1499430165268794e-07
+headline_fd_phys,CELL 34,-2.5965e-01,-2.5965e-01,True,3.1407711846287434e-06
+gamma_cf_vs_model_fd_relfrob,CELL 35,2.28e-04,2.28e-04,True,5.155878091248111e-09
+xi_xmv10_cf_vs_model_fd_relfrob,CELL 35,4.70e-04,4.70e-04,True,3.358621490518734e-07
+prop_nrmse,TEP-TABLE,0.303,0.303,True,0.0004206864833831703
+prop_relfrob,TEP-TABLE,1.015,1.015,True,0.00011900301775935596
+prop_pearson,TEP-TABLE,0.022,0.022,True,0.00047870971894716993
+prop_lam_relfrob,TEP-TABLE,0.418,0.418,True,0.00011116611640749063
+prop_sf1,TEP-TABLE,0.161,0.161,True,0.0004906832298136599
+prop_xiratio,TEP-TABLE,1.065,1.065,True,0.00020743946212298248
+prop_stab,TEP-TABLE,1.000,1.000,True,0.0
+edmdc_nrmse,TEP-TABLE,0.314,0.314,True,0.00021089631842613477
+edmdc_relfrob,TEP-TABLE,1.350,1.350,True,2.5790341062759126e-05
+edmdc_pearson,TEP-TABLE,0.120,0.120,True,0.00035801425577138
+edmdc_lam_relfrob,TEP-TABLE,0.861,0.861,True,0.0004063898880575234
+edmdc_sf1,TEP-TABLE,0.167,0.167,True,0.00033333333333335213
+edmdc_xiratio,TEP-TABLE,n/a,n/a,True,
+edmdc_stab,TEP-TABLE,1.000,1.000,True,0.0

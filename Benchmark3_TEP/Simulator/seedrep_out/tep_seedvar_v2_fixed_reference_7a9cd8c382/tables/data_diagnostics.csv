@@ -1,0 +1,2 @@
+unit,data_source,flags,n_train_kept,n_val_kept,train_runs,val_runs,flagged_runs_y_train,flagged_runs_y_val,max_abs_y_train,max_abs_y_val,degenerate_y,degenerate_u,cell7_float32_stats_finite_y,cell7_vs_f64_max_rel_diff_sd_y,max_abs_z_train,max_abs_z_val,r2_dy_given_y,r2_dy_given_yu,cond_excitation_min_eig
+dataset,reference_cache,extreme_raw_data,400,40,400,40,152,14,7652.94140625,7275.77001953125,[],[],True,2.079848592251688e-05,19.05807876586914,11.663595199584961,0.06664105730988712,0.07822897287013031,0.8829548469383635

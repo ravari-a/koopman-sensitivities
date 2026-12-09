@@ -1,0 +1,3 @@
+method,kind,requested,ok,ok_flagged,invalid_data,invalid_scaling,model_failure,error,pending
+prop,per_seed,10,10,10,0,0,0,0,0
+edmdc,deterministic,1,1,1,0,0,0,0,0

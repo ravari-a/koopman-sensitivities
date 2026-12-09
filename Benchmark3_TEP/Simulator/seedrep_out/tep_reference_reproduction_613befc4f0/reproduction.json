@@ -1,0 +1,75 @@
+{
+ "at": "2026-10-28T17:11:12",
+ "env": {
+  "cudnn_benchmark": true,
+  "device": "cuda",
+  "gpu": "NVIDIA A100 80GB PCIe",
+  "joblib": "1.4.2",
+  "methods": [
+   "prop",
+   "edmdc"
+  ],
+  "numpy": "1.26.4",
+  "python": "3.11.9",
+  "seeds": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "started_at": "2026-10-28T17:11:12",
+  "tep": "2.5.0+src11ff3c69f9ac",
+  "tf32_matmul": true,
+  "torch": "2.2.0+cu121"
+ },
+ "epochs_train_match": 150,
+ "epochs_val_match": 150,
+ "float64_fix_effect": {
+  "max_abs_diff_mu_u": 9.27867560562845e-05,
+  "max_abs_diff_mu_y": 0.007508629108087916,
+  "max_abs_diff_normalized_y_train": 0.0071544647216796875,
+  "max_rel_diff_sd_u": 1.7805163221732191e-06,
+  "max_rel_diff_sd_y": 2.079848592251688e-05
+ },
+ "mismatches": [],
+ "n_epochs": 150,
+ "n_match": 42,
+ "n_quantities": 42,
+ "reference": {
+  "file": "tep_simdata_7dd346fa96.pkl",
+  "key": {
+   "amp": 0.5,
+   "backend": "python",
+   "clip": true,
+   "dwell": [
+    2,
+    4
+   ],
+   "exc": "closed_dither",
+   "free": 1,
+   "hi": 100.0,
+   "lo": 0.0,
+   "nfrac": 0.05,
+   "ntr": 400,
+   "nva": 40,
+   "rec": 60,
+   "rho": 0.3,
+   "seed0": 1000,
+   "settle": 1.0,
+   "spr": 30,
+   "warm": 4
+  },
+  "key_exc_as_recorded": "closed_dither",
+  "n_train_runs": 400,
+  "n_val_runs": 40,
+  "sha256": "9e5141cad0f992d79c46b6fda907c380b145eccc9ca03698bf541ec7eee2e27f",
+  "size_bytes": 2801009
+ },
+ "settings_changed": false
+}

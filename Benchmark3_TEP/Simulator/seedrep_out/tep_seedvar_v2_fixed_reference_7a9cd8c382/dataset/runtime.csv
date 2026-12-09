@@ -1,0 +1,4 @@
+unit,method,stage,seconds,ok,device,finished_at
+dataset,-,data,0.016,True,cuda,2026-10-28T17:11:32
+dataset,-,preprocess,0.118,True,cuda,2026-10-28T17:11:32
+dataset,-,unit_total,0.238,True,cuda,2026-10-28T17:11:32
